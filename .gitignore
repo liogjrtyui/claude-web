@@ -1,0 +1,8 @@
+node_modules/
+server.log
+payload.json
+test.cmd
+test.json
+*.docx
+*.txt
+start.bat

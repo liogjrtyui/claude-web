@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code Web 🐾</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header>
+      <div class="header-left">
+        <h1>🐾 DeepSeek Chat</h1>
+        <span class="version" id="version">Web</span>
+      </div>
+      <div class="header-right">
+        <button id="clear-btn" title="清除对话">🗑️</button>
+      </div>
+    </header>
+
+    <!-- Messages area -->
+    <div id="messages"></div>
+
+    <!-- Status bar -->
+    <div id="status-bar">
+      <span id="status-text">就绪 ✓</span>
+      <span id="session-info"></span>
+    </div>
+
+    <!-- Input area -->
+    <div id="input-area">
+      <textarea id="prompt-input" rows="3" placeholder="输入你的问题，按 Ctrl+Enter 发送..."></textarea>
+      <button id="send-btn">▶ 发送</button>
+    </div>
+  </div>
+
+  <!-- Dropdown for quick prompts -->
+  <div id="quick-prompts">
+    <button class="quick-btn" data-prompt="解释一下当前目录的代码结构">📁 解释代码结构</button>
+    <button class="quick-btn" data-prompt="帮我审查这段代码的安全性">🔒 安全审查</button>
+    <button class="quick-btn" data-prompt="写一个单元测试">🧪 写单元测试</button>
+    <button class="quick-btn" data-prompt="优化这个函数的性能">⚡ 性能优化</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
